@@ -1,0 +1,172 @@
+[
+  {
+    "id": "s01",
+    "phone": "0812-3456-7001",
+    "address": "Jl. Melati No. 12, Jatiroto"
+  },
+  {
+    "id": "s02",
+    "phone": "0813-2345-7002",
+    "address": "Jl. Mawar No. 4, Jatiroto"
+  },
+  {
+    "id": "s03",
+    "phone": "0823-xxxx-9198",
+    "address": "Pesido, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s04",
+    "phone": "0857-3344-7004",
+    "address": "Jl. Anggrek No. 21, Jatiroto"
+  },
+  {
+    "id": "s05",
+    "phone": "0822-xxxx-7620",
+    "address": "Pengkol, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s06",
+    "phone": "0813-xxxx-0850",
+    "address": "Mojopuro, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s07",
+    "phone": "0852-5544-7007",
+    "address": "Jl. Cempaka No. 9, Jatiroto"
+  },
+  {
+    "id": "s08",
+    "phone": "0857-2211-7008",
+    "address": "Jl. Kamboja No. 14, Jatiroto"
+  },
+  {
+    "id": "s09",
+    "phone": "0822-xxxx-7148",
+    "address": "Sambiroto Lor, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s10",
+    "phone": "0822-xxxx-7657",
+    "address": "Rejosari, Jatisrono Wonogiri"
+  },
+  {
+    "id": "s11",
+    "phone": "0831-3917-5125",
+    "address": "Pesido, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s12",
+    "phone": "0882-xxxx-0959",
+    "address": "Sembukan, Sidoharjo, Wonogiri"
+  },
+  {
+    "id": "s13",
+    "phone": "0812-7788-7013",
+    "address": "Jl. Bougenville No. 5, Jatiroto"
+  },
+  {
+    "id": "s14",
+    "phone": "0813-5566-7014",
+    "address": "Jl. Asoka No. 23, Jatiroto"
+  },
+  {
+    "id": "s15",
+    "phone": "0812-xxxx-7178",
+    "address": "Rejosari, Jatisrono, Wonogiri"
+  },
+  {
+    "id": "s16",
+    "phone": "0822-xxxx-9132",
+    "address": "Balepanjang, Jatipurno, Wonogiri"
+  },
+  {
+    "id": "s17",
+    "phone": "0812-xxxx-0864",
+    "address": "Jatisari, Jatisrono, Wonogiri"
+  },
+  {
+    "id": "s18",
+    "phone": "0813-1212-7018",
+    "address": "Jl. Jati No. 18, Jatiroto"
+  },
+  {
+    "id": "s19",
+    "phone": "0852-3434-7019",
+    "address": "Jl. Sengon No. 10, Jatiroto"
+  },
+  {
+    "id": "s20",
+    "phone": "0857-5656-7020",
+    "address": "Jl. Cendana No. 13, Jatiroto"
+  },
+  {
+    "id": "s21",
+    "phone": "0812-xxxx-2522",
+    "address": "Pengkol, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s22",
+    "phone": "0813-9090-7022",
+    "address": "Jl. Mangga No. 16, Jatiroto"
+  },
+  {
+    "id": "s23",
+    "phone": "0852-2323-7023",
+    "address": "Jl. Rambutan No. 22, Jatiroto"
+  },
+  {
+    "id": "s24",
+    "phone": "0852-xxxx-7364",
+    "address": "Ngelo, Jatiroto, Wonogiri "
+  },
+  {
+    "id": "s25",
+    "phone": "0858-xxxx-0693",
+    "address": "Sugihan, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s26",
+    "phone": "0831-xxxx-1814",
+    "address": "Sidorejo, Jatisrono, Wonogiri"
+  },
+  {
+    "id": "s27",
+    "phone": "0857-xxxx-0214",
+    "address": "Banar Kidul, Jatipurno, Wonogiri"
+  },
+  {
+    "id": "s28",
+    "phone": "0882-xxxx-4534",
+    "address": "Ngelo, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s29",
+    "phone": "0812-5656-7029",
+    "address": "Jl. Pisang No. 29, Jatiroto"
+  },
+  {
+    "id": "s30",
+    "phone": "0882-xxxx-5464",
+    "address": "Sempukerep, Sidoharjo, Wonogiri"
+  },
+  {
+    "id": "s31",
+    "phone": "0813-2791-1148",
+    "address": "Pengkol, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s32",
+    "phone": "0813-xxxx-4727",
+    "address": "Sugihan, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s33",
+    "phone": "0856-xxxx-6949",
+    "address": "Ngelo, Jatiroto, Wonogiri"
+  },
+  {
+    "id": "s34",
+    "phone": "0812-xxxx-9068",
+    "address": "Giriyoso, Jatipurno, Wonogiri"
+  }
+]

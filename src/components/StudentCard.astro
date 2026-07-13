@@ -1,0 +1,99 @@
+---
+import { roleLabel } from "../data/roles.js";
+
+interface Student {
+  id: string;
+  absen: number;
+  name: string | null;
+  nickname: string | null;
+  photo: string | null;
+  quote: string | null;
+  instagram: string | null;
+  role: string | null;
+}
+
+interface Props {
+  student: Student;
+}
+
+const { student } = Astro.props;
+const badge = roleLabel(student.role);
+const absenStr = String(student.absen).padStart(2, "0");
+---
+
+<!--
+  Polaroid card — PUBLIC fields only (no phone/address ever rendered here).
+  Click opens the shared modal (handled in animations.js via data-student-id).
+  Instagram link stops modal opening so it opens the profile directly.
+  NOTE: rotation + scroll transforms (x/scale/autoAlpha) are owned entirely by
+  GSAP (animations.js), not CSS, to avoid transform conflicts. Hover is CSS
+  box-shadow only (no transform) so it never fights the scrub timeline.
+  Reduced-motion CSS fallback lives in global.css under
+  @media (prefers-reduced-motion: reduce).
+-->
+<div
+  class="polaroid-card group relative select-none"
+  role="button"
+  tabindex="0"
+  aria-label={`Buka profil ${student.name || `Absen ${student.absen}`}`}
+  data-student-id={student.id}
+  data-absen={student.absen}
+>
+  <div class="polaroid-inner relative flex flex-col bg-ivory p-2.5 pb-5 sm:p-3 sm:pb-6 rounded-[4px] shadow-[0_4px_12px_rgba(59,47,47,0.12),0_1px_3px_rgba(59,47,47,0.08)] transition-all duration-300 group-hover:scale-[1.03] group-hover:-translate-y-1.5 group-hover:rotate-0 group-hover:shadow-[0_14px_32px_rgba(59,47,47,0.22)] group-hover:z-10 before:absolute before:inset-0 before:opacity-5 before:pointer-events-none before:bg-[url('data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'n\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.9\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23n)\'/%3E%3C/svg%3E')] before:z-10">
+
+    <!-- Scrapbook Washi Tape -->
+    <div class="scrapbook-tape left-1/2 -top-2.5 sm:-top-3 -translate-x-1/2 -rotate-2"></div>
+
+    <!-- Photo (real image when available, empty placeholder otherwise) -->
+    <div class="relative overflow-hidden rounded-[2px] after:absolute after:inset-0 after:shadow-[inset_0_0_40px_rgba(0,0,0,0.3)] after:pointer-events-none">
+      {student.photo ? (
+        <img
+          src={student.photo}
+          alt={`Foto ${student.name}`}
+          class="photo-placeholder w-full object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+      ) : (
+        <div class="photo-placeholder w-full"></div>
+      )}
+      {badge && (
+        <span class="role-badge">{badge}</span>
+      )}
+    </div>
+
+    <!-- Caption -->
+    <div class="polaroid-caption pt-[10px] font-body">
+      <p class="flex items-baseline gap-1.5">
+        <span class="text-taupe text-xs sm:text-sm font-medium tabular-nums">{absenStr}</span>
+        {student.name && (
+          <span class="text-espresso text-sm sm:text-[1.25rem] leading-tight font-semibold">
+            {student.name}
+          </span>
+        )}
+      </p>
+      {student.instagram && (
+        <a
+          href={`https://instagram.com/${student.instagram}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1 mt-0.5 text-mocha text-xs sm:text-sm hover:text-rose transition-colors max-w-full overflow-hidden"
+          aria-label={`Instagram @${student.instagram}`}
+          data-instagram
+        >
+          <svg width="12" height="12" class="sm:w-[13px] sm:h-[13px] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span class="truncate">@{student.instagram}</span>
+        </a>
+      )}
+      {student.quote && (
+        <p class="mt-2 text-espresso font-handwriting text-lg sm:text-xl leading-tight line-clamp-2 -rotate-1 opacity-90 relative z-20">
+          {student.quote}
+        </p>
+      )}
+    </div>
+  </div>
+</div>

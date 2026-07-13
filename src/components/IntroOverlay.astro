@@ -1,0 +1,27 @@
+---
+interface Props {
+  line1: string;
+  line2: string;
+}
+
+const { line1, line2 } = Astro.props;
+---
+
+<!--
+  Full-screen intro overlay. First element in <body> so it covers everything.
+  Visibility/animation is owned by animations.js (GSAP timeline). It is set to
+  display:none after the intro completes, or immediately under reduced-motion.
+-->
+<div
+  class="intro-overlay fixed inset-0 z-[9998] bg-cream flex flex-col items-center justify-center gap-4 px-6"
+  aria-hidden="false"
+  role="dialog"
+  aria-label="Pembuka"
+>
+  <p class="intro-text intro-line-1 font-display italic text-espresso text-center text-2xl sm:text-3xl md:text-[2.5rem] leading-snug max-w-2xl">
+    {line1}
+  </p>
+  <p class="intro-text intro-line-2 font-display italic text-espresso text-center text-2xl sm:text-3xl md:text-[2.5rem] leading-snug max-w-2xl">
+    {line2}
+  </p>
+</div>

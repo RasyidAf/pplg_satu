@@ -1,0 +1,342 @@
+[
+  {
+    "id": "s01",
+    "absen": 1,
+    "name": "Abid Chandra Revangga",
+    "nickname": "Abid",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": "seksi_olahraga_1"
+  },
+  {
+    "id": "s02",
+    "absen": 2,
+    "name": "Amelia Khazanah",
+    "nickname": "Amel",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s03",
+    "absen": 3,
+    "name": "Anastasya Sabilla Rizqi",
+    "nickname": "Anastasya",
+    "photo": "/photos/03.jpeg",
+    "quote": "the scary news is. you're on your own now. But the cool news is. you're on your nown! -Taylor Swift",
+    "instagram": "anstsya09_",
+    "role": "seksi_kesehatan_2"
+  },
+  {
+    "id": "s04",
+    "absen": 4,
+    "name": "Andiny Vhelita Zahra",
+    "nickname": "Andiny",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s05",
+    "absen": 5,
+    "name": "Arisca Octa Viani",
+    "nickname": "Arisca",
+    "photo": "/photos/05.jpg",
+    "quote": "Kamu mungkin mengalami hal buruk dari ini, namun ingatlah bahwa ini hanya merupakan hari yang buruk bukan kehidupan yang buruk",
+    "instagram": "viaoctarsc",
+    "role": "wakil_ketua"
+  },
+  {
+    "id": "s06",
+    "absen": 6,
+    "name": "Belva Alif Faizki",
+    "nickname": "Belva",
+    "photo": "/photos/06.png",
+    "quote": "Fokus pada proses, ikhlas pada hasil.",
+    "instagram": "b.a.f_1",
+    "role": "keamanan_1"
+  },
+  {
+    "id": "s07",
+    "absen": 7,
+    "name": "Chealsea Apri Sabbillillah",
+    "nickname": "Chealsea",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s08",
+    "absen": 8,
+    "name": "Destri Ana Bidani",
+    "nickname": "Destri",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s09",
+    "absen": 9,
+    "name": "Dewantara Wisnu Ramdani",
+    "nickname": "Dewantara",
+    "photo": "/photos/09.jpeg",
+    "quote": "Nyanto bilang, rezeki tidak datang karena menunggu, tetapi karena usaha dan doa.",
+    "instagram": "wisnu.14_",
+    "role": "seksi_olahraga_2"
+  },
+  {
+    "id": "s10",
+    "absen": 10,
+    "name": "Dita Puspita Sari",
+    "nickname": "Dita",
+    "photo": "/photos/10.jpg",
+    "quote": "god's plan is worth the wait. be patient. trust him.",
+    "instagram": "ditaapspta_",
+    "role": null
+  },
+  {
+    "id": "s11",
+    "absen": 11,
+    "name": "Ega Clara Revanggi",
+    "nickname": "Ega",
+    "photo": "/photos/11.jpeg",
+    "quote": "Definisikan kesuksesan dengan caramu sendiri, capai dengan aturanmu sendiri, dan bangun kehidupan yang bangga kamu jalani.",
+    "instagram": "eclr_ga",
+    "role": "bendahara_1"
+  },
+  {
+    "id": "s12",
+    "absen": 12,
+    "name": "Eka Zyahra Wati",
+    "nickname": "Eka",
+    "photo": "/photos/12.jpg",
+    "quote": "Jangan menilai buku dari sampulnya. Jangan pula menilai teman dari hartanya. Sahabat sejati datang dari hati, bukan dari status sosial.",
+    "instagram": "raa.araaaa",
+    "role": null
+  },
+  {
+    "id": "s13",
+    "absen": 13,
+    "name": "Fitri Dwi Wulandari",
+    "nickname": "Fitri",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s14",
+    "absen": 14,
+    "name": "Hanifah Rahma Amalia",
+    "nickname": "Hanifah",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s15",
+    "absen": 15,
+    "name": "Ikhwanu Robik Saputra",
+    "nickname": "Ikhwanu",
+    "photo": "/photos/15.jpg",
+    "quote": "Roti dan mie ayam",
+    "instagram": "ikuwandesu",
+    "role": "seksi_perlengkapan_1"
+  },
+  {
+    "id": "s16",
+    "absen": 16,
+    "name": "Imanda Qurrota'Aini",
+    "nickname": "Imanda",
+    "photo": "/photos/16.jpg",
+    "quote": "Gagal di dunia masih bisa dicoba lagi, Gagal di akhirat tidak bisa Hidup Kembali",
+    "instagram": "ainiimandaqurrota",
+    "role": null
+  },
+  {
+    "id": "s17",
+    "absen": 17,
+    "name": "Indah Nur Aprilia",
+    "nickname": "Indah",
+    "photo": "/photos/17.jpg",
+    "quote": "Jangan pernah menyerah, karena hal-hal besar membutuhkan waktu.",
+    "instagram": "aprilia.ndaaa_",
+    "role": "bendahara_2"
+  },
+  {
+    "id": "s18",
+    "absen": 18,
+    "name": "Kesya Dwi Andhini",
+    "nickname": "Kesya",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": "sekretaris_1"
+  },
+  {
+    "id": "s19",
+    "absen": 19,
+    "name": "Muammar Hafidz Ihsan",
+    "nickname": "Muammar",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": "seksi_perlengkapan_2"
+  },
+  {
+    "id": "s20",
+    "absen": 20,
+    "name": "Nadya Fitrian Maharani",
+    "nickname": "Nadya",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s21",
+    "absen": 21,
+    "name": "Nafisa Marcenia Purbaningrum",
+    "nickname": "Nafisa",
+    "photo": "/photos/21.webp",
+    "quote": "Hidup memang berat, makanya tuhan ciptain Windah Basudara.",
+    "instagram": "lapisaanjy",
+    "role": null
+  },
+  {
+    "id": "s22",
+    "absen": 22,
+    "name": "Najwa Istiqomah",
+    "nickname": "Najwa",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s23",
+    "absen": 23,
+    "name": "Nasya Anggellistya Anggraini",
+    "nickname": "Nasya",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": "sekretaris_2"
+  },
+  {
+    "id": "s24",
+    "absen": 24,
+    "name": "Pipit Fajarani",
+    "nickname": "Pipit",
+    "photo": "/photos/24.jpeg",
+    "quote": "hidup hanya sedang berputar, bukan berhenti",
+    "instagram": "pipitfrni_",
+    "role": null
+  },
+  {
+    "id": "s25",
+    "absen": 25,
+    "name": "Queishah Izza Gina Ramadhani",
+    "nickname": "Queishah",
+    "photo": "/photos/25.jpg",
+    "quote": "if it doesn't happen the way u wanted, it will happen in a better way than imagined that's the beauty of God's plan",
+    "instagram": "ijaaagnz",
+    "role": null
+  },
+  {
+    "id": "s26",
+    "absen": 26,
+    "name": "Rasyid Amrul Fathony",
+    "nickname": "Rasyid",
+    "photo": null,
+    "quote": "The more calmer you are, the more clearer you think",
+    "instagram": null,
+    "role": "keamanan_2"
+  },
+  {
+    "id": "s27",
+    "absen": 27,
+    "name": "Restu Wijaya",
+    "nickname": "Restu",
+    "photo": "/photos/27.jpeg",
+    "quote": "Let it flow:>",
+    "instagram": "_tutuuuu.W",
+    "role": "ketua"
+  },
+  {
+    "id": "s28",
+    "absen": 28,
+    "name": "Resya Nur Cahyanti",
+    "nickname": "Resya",
+    "photo": "/photos/28.webp",
+    "quote": "Bukan tentang seberapa kuat kamu, tapi tentang seberapa lama kamu bisa bertahan.",
+    "instagram": "resyanrr_",
+    "role": "seksi_kebersihan_1"
+  },
+  {
+    "id": "s29",
+    "absen": 29,
+    "name": "Silva Arum Permata",
+    "nickname": "Silva",
+    "photo": null,
+    "quote": null,
+    "instagram": null,
+    "role": null
+  },
+  {
+    "id": "s30",
+    "absen": 30,
+    "name": "Sinta Elma Aulia",
+    "nickname": "Sinta",
+    "photo": "/photos/30.jpeg",
+    "quote": "Hidup bukan tentang menunggu hujan berlalu, melainkan belajar menari di tengah hujan.",
+    "instagram": "sntaelmaaa",
+    "role": null
+  },
+  {
+    "id": "s31",
+    "absen": 31,
+    "name": "Tien's Khalika Putri Wijaya",
+    "nickname": "Tien",
+    "photo": "/photos/31.jpg",
+    "quote": "Everything works out for you",
+    "instagram": "tinss_kha",
+    "role": null
+  },
+  {
+    "id": "s32",
+    "absen": 32,
+    "name": "Yaraika Purnama Dhani",
+    "nickname": "Yaraika",
+    "photo": "/photos/32.jpg",
+    "quote": "hidup ini hanya sebuah permainan, jika kamu tidak pandai bermain maka kamu akan di permainankan",
+    "instagram": "yaraa_ika",
+    "role": "seksi_kesehatan_1"
+  },
+  {
+    "id": "s33",
+    "absen": 33,
+    "name": "Yulianti",
+    "nickname": "Yuli",
+    "photo": "/photos/33.jpg",
+    "quote": "Hidup itu bukan tentang memiliki segalanya, melainkan mampu mensyukuri segalanya. ",
+    "instagram": "yulia_antiiii",
+    "role": "seksi_kebersihan_2"
+  },
+  {
+    "id": "s34",
+    "absen": 34,
+    "name": "Zahra Citra Aulia",
+    "nickname": "Zahra",
+    "photo": "/photos/34.jpg",
+    "quote": "Tidak semua perjuangan ditemani, tapi semua mimpi tetap bisa diraih",
+    "instagram": "zhctr.aly",
+    "role": null
+  }
+]

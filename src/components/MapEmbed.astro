@@ -1,0 +1,16 @@
+---
+// Keyless Google Maps embed (no API key required) pointing to a search for
+// the school. Replace the src `q=` value or swap to an Embed API pb= string
+// when a precise location / marker is needed.
+const src =
+  "https://maps.google.com/maps?q=SMK%20Negeri%201%20Jatiroto&output=embed";
+---
+
+<iframe
+  class="map-embed w-full h-[280px] md:h-[400px] rounded-teacher border-0"
+  src={src}
+  title="Lokasi SMK Negeri 1 Jatiroto"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  allowfullscreen
+></iframe>

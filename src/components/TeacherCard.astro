@@ -1,0 +1,56 @@
+---
+interface Teacher {
+  grade: number;
+  name: string;
+  photo: string;
+  subject: string;
+  quote?: string;
+}
+
+interface Props {
+  teacher: Teacher;
+}
+
+const { teacher } = Astro.props;
+const initials = teacher.name
+  .replace(/^(Dra\.|Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i, "")
+  .split(" ")
+  .filter((w) => /^[A-Za-z]/.test(w))
+  .slice(0, 2)
+  .map((w) => w.charAt(0).toUpperCase())
+  .join("");
+---
+
+<div class="teacher-card group relative w-full h-[280px] sm:h-[300px] [perspective:1000px] cursor-pointer">
+  <div class="teacher-card-inner relative w-full h-full transition-transform duration-700 [transform-style:preserve-3d] sm:group-hover:[transform:rotateY(180deg)]">
+    
+    <!-- Front Face -->
+    <div class="absolute inset-0 glass-card p-6 flex flex-col items-center justify-center text-center [backface-visibility:hidden]">
+      <!-- Scrapbook Washi Tape -->
+      <div class="scrapbook-tape left-1/2 -top-2.5 sm:-top-3 -translate-x-1/2 rotate-1 z-20"></div>
+
+      <div class="photo-placeholder w-24 h-24 sm:w-28 sm:h-28 rounded-full flex items-center justify-center mb-4 ring-2 ring-rose/20 bg-gradient-to-br from-sand to-ivory">
+        <span class="font-display text-2xl sm:text-3xl text-espresso/40 select-none">{initials}</span>
+      </div>
+
+      <span class="text-[10px] sm:text-xs font-semibold tracking-wide uppercase text-rose bg-rose/10 px-3 py-1 rounded-full mb-2 sm:mb-3">
+        Kelas {teacher.grade}
+      </span>
+
+      <h3 class="font-display text-base sm:text-lg text-espresso leading-tight">
+        {teacher.name}
+      </h3>
+      <p class="text-mocha text-xs sm:text-sm mt-1">{teacher.subject}</p>
+    </div>
+
+    <!-- Back Face -->
+    <div class="absolute inset-0 glass-card bg-cream/95 p-6 flex flex-col items-center justify-center text-center [backface-visibility:hidden] [transform:rotateY(180deg)] border border-rose/20 shadow-inner">
+      <svg class="w-6 h-6 sm:w-8 sm:h-8 text-rose/40 mb-3 sm:mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+      <p class="font-display italic text-espresso text-sm sm:text-base leading-relaxed">
+        "{teacher.quote || 'Teruslah belajar, karena hidup tak pernah berhenti memberi pelajaran.'}"
+      </p>
+      <div class="mt-4 w-12 h-px bg-rose/30"></div>
+    </div>
+
+  </div>
+</div>

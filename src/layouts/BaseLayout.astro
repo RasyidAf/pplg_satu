@@ -1,0 +1,41 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Yearbook Digital — PPLG 1 · SMK Negeri 1 Jatiroto",
+  description = "Kenang-kenangan digital kelas PPLG 1 SMK Negeri 1 Jatiroto. 34 siswa, tiga tahun, satu cerita.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#F5F0E8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Handwriting font for quotes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet" />
+
+    <title>{title}</title>
+  </head>
+  <body class="bg-cream text-espresso font-body antialiased grain-overlay">
+    
+    <slot />
+
+    <!-- Client-side animations & interactions (bundled, deferred) -->
+    <script>
+      import "../scripts/animations.js";
+    </script>
+  </body>
+</html>

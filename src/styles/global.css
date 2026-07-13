@@ -1,0 +1,272 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/playfair-display";
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Design tokens (Tailwind v4 CSS-first config)                        */
+/* ------------------------------------------------------------------ */
+@theme {
+  /* Colors */
+  --color-cream: #f5f0e8;
+  --color-ivory: #fdf8f2;
+  --color-rose: #c9847a;
+  --color-sand: #d4a373;
+  --color-espresso: #3b2f2f;
+  --color-mocha: #7a6660;
+  --color-taupe: #b5a49e;
+
+  /* Fonts */
+  --font-display: "Playfair Display Variable", "Playfair Display", serif;
+  --font-body: "Inter Variable", "Inter", sans-serif;
+  --font-handwriting: "Caveat", cursive;
+
+  /* Border radii */
+  --radius-polaroid: 4px;
+  --radius-modal: 24px;
+  --radius-teacher: 16px;
+
+  /* Aspect ratio */
+  --aspect-photo: 3 / 4;
+}
+
+/* ------------------------------------------------------------------ */
+/* Plain CSS variables (non-utility values)                           */
+/* ------------------------------------------------------------------ */
+:root {
+  --glass-modal-bg: rgba(253, 248, 242, 0.85);
+  --glass-card-bg: rgba(253, 248, 242, 0.55);
+  --glass-border: rgba(201, 132, 122, 0.2);
+  --glass-border-strong: rgba(201, 132, 122, 0.25);
+  --shadow-espresso: rgba(59, 47, 47, 0.08);
+  --shadow-polaroid: 0 4px 12px rgba(59, 47, 47, 0.12), 0 1px 3px rgba(59, 47, 47, 0.08);
+  --shadow-modal: 0 20px 60px rgba(59, 47, 47, 0.15);
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-espresso);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.is-flipped {
+  transform: rotateY(180deg) !important;
+}
+
+::selection {
+  background: rgba(201, 132, 122, 0.25);
+  color: var(--color-espresso);
+}
+
+/* ------------------------------------------------------------------ */
+/* Component classes — placed in @layer components so Tailwind         */
+/* utilities (e.g. responsive border-radius on the modal) can override */
+/* them. Unlayered CSS would otherwise win over layered utilities.    */
+/* ------------------------------------------------------------------ */
+@layer components {
+  /* Grain overlay (always on top, never blocks interaction) */
+  .grain-overlay::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    opacity: 0.03;
+    pointer-events: none;
+    z-index: 9999;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Glassmorphism */
+  .glass-modal {
+    background: var(--glass-modal-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border-strong);
+    border-radius: var(--radius-modal);
+    box-shadow: var(--shadow-modal);
+  }
+
+  .glass-card {
+    background: var(--glass-card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-teacher);
+    box-shadow: 0 4px 24px var(--shadow-espresso),
+      inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  }
+
+  /* Polaroid card */
+  .polaroid-card {
+    cursor: pointer;
+    position: relative;
+  }
+  
+  .polaroid-inner {
+    transform: rotate(var(--base-rot, 0deg));
+    will-change: transform;
+  }
+  
+  /* Hover Interactive Lift */
+  @media (hover: hover) {
+    .polaroid-card:hover .polaroid-inner {
+      transform: scale(1.04) translateY(-6px) rotate(0deg) !important;
+    }
+  }
+
+  /* Paper texture grain on card surface */
+  .polaroid-inner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.05;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    z-index: 10;
+    border-radius: inherit;
+  }
+
+  .polaroid-photo {
+    width: 100%;
+    aspect-ratio: var(--aspect-photo);
+    object-fit: cover;
+    display: block;
+    border-radius: 2px;
+  }
+
+  .photo-placeholder {
+    background: linear-gradient(135deg, #d4a373 0%, #c9847a 100%);
+    aspect-ratio: var(--aspect-photo);
+  }
+
+  .role-badge {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    background: var(--color-sand);
+    color: var(--color-espresso);
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    letter-spacing: 0.02em;
+  }
+
+  /* Scrapbook Tape */
+  .scrapbook-tape {
+    position: absolute;
+    width: 60px;
+    height: 20px;
+    background-color: rgba(253, 248, 242, 0.85); /* Thicker Ivory */
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    box-shadow: 0 2px 5px rgba(59, 47, 47, 0.12), inset 0 0 0 1px rgba(255,255,255,0.4);
+    z-index: 20;
+    pointer-events: none;
+    clip-path: polygon(4% 0%, 97% 6%, 95% 100%, 0% 92%);
+  }
+
+  @media (min-width: 640px) {
+    .scrapbook-tape {
+      width: 80px;
+      height: 24px;
+    }
+  }
+
+  /* Section divider as Washi Tape */
+  .section-divider {
+    height: 24px;
+    width: 140px;
+    background-color: rgba(201, 132, 122, 0.35); /* Thicker soft rose */
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    box-shadow: 0 2px 4px rgba(59, 47, 47, 0.1), inset 0 0 0 1px rgba(255,255,255,0.2);
+    clip-path: polygon(2% 10%, 98% 0%, 100% 90%, 0% 100%);
+    margin: 1.5rem auto;
+  }
+
+  /* Floating background decorations */
+  .bg-blob {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(80px);
+    opacity: 0.25;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Hero scroll indicator bounce */
+  .hero-scroll-indicator {
+    animation: bounce 2s ease-in-out infinite;
+  }
+
+  /* Staggered Grid for organic scatter layout */
+  .students-grid {
+    align-items: start;
+  }
+  @media (min-width: 640px) and (max-width: 767px) {
+    .students-grid .polaroid-card:nth-child(2n) { margin-top: 2.5rem; }
+  }
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .students-grid .polaroid-card:nth-child(3n-1) { margin-top: 3rem; }
+  }
+  @media (min-width: 1024px) {
+    .students-grid .polaroid-card:nth-child(2n) { margin-top: 3.5rem; }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Keyframes (unlayered)                                              */
+/* ------------------------------------------------------------------ */
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Reduced motion fallback                                            */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Skip the intro overlay entirely (no JS needed, avoids a cream flash). */
+  .intro-overlay {
+    display: none !important;
+  }
+
+  /* Static polaroid rotation as a no-JS / reduced-motion fallback.
+     GSAP owns transforms in the full experience. */
+  .polaroid-card:nth-child(odd) {
+    transform: rotate(1deg);
+  }
+  .polaroid-card:nth-child(even) {
+    transform: rotate(-1deg);
+  }
+  .polaroid-card:nth-child(3n) {
+    transform: rotate(2deg);
+  }
+}

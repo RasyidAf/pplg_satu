@@ -1,0 +1,116 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import IntroOverlay from "../components/IntroOverlay.astro";
+import StudentCard from "../components/StudentCard.astro";
+import StudentModal from "../components/StudentModal.astro";
+import TeacherCard from "../components/TeacherCard.astro";
+import MapEmbed from "../components/MapEmbed.astro";
+import intro from "../data/intro.json";
+import students from "../data/students.json";
+import teachers from "../data/teachers.json";
+
+// Ensure ordering by attendance number.
+const sortedStudents = [...students].sort((a, b) => a.absen - b.absen);
+const gradYear = "2026";
+---
+
+<BaseLayout>
+  {/* ===== 0. INTRO OVERLAY (must be first element in body) ===== */}
+  <IntroOverlay line1={intro.line1} line2={intro.line2} />
+
+  <main id="main-content" class="relative">
+    {/* ===== 1. HERO SECTION ===== */}
+    <section class="hero relative min-h-screen flex flex-col items-center justify-center text-center px-4 sm:px-6 pt-20 pb-16 overflow-hidden" style="min-height:100svh">
+      <!-- decorative background blobs -->
+      <div class="bg-blob bg-sand w-72 h-72 -top-10 -left-10"></div>
+      <div class="bg-blob bg-rose w-80 h-80 bottom-10 -right-16"></div>
+
+      <div class="relative z-10 max-w-3xl">
+        <p class="hero-eyebrow text-mocha text-sm sm:text-base font-medium tracking-[0.2em] uppercase">
+          SMK Negeri 1 Jatiroto
+        </p>
+        <h1 class="hero-title font-display font-bold text-espresso mt-5 text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05]">
+          Kelas PPLG 1
+        </h1>
+        <p class="hero-title-year font-display text-rose mt-3 text-2xl sm:text-3xl">
+          Angkatan {gradYear}
+        </p>
+        <p class="hero-tagline font-display italic text-mocha mt-6 text-lg sm:text-xl leading-relaxed max-w-xl mx-auto">
+          Tiga tahun berbagi bangku, satu cerita yang tak akan terlupa.
+        </p>
+
+        <div class="hero-scroll-indicator mt-10 sm:mt-14 flex flex-col items-center gap-2 text-taupe">
+          <span class="text-xs tracking-[0.2em] uppercase">Scroll</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    {/* ===== 2. STUDENT GRID ===== */}
+    <section id="students" class="relative px-4 sm:px-8 py-16 sm:py-28 max-w-7xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+        <h2 class="section-title font-display font-semibold text-espresso text-3xl sm:text-4xl md:text-[2.5rem]">
+          34 Cerita, Satu Kelas
+        </h2>
+        <div class="section-divider w-32 mx-auto mt-5"></div>
+        <p class="text-mocha mt-5 max-w-lg mx-auto">
+          Klik setiap foto untuk mengenal lebih dekat teman-teman PPLG 1.
+        </p>
+      </div>
+
+      <div class="students-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 md:gap-7">
+        {sortedStudents.map((student) => <StudentCard student={student} />)}
+      </div>
+    </section>
+
+    {/* ===== 3. TEACHERS ===== */}
+    <section class="teachers-section relative px-4 sm:px-8 py-16 sm:py-28 max-w-6xl mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+        <h2 class="teachers-title section-title font-display font-semibold text-espresso text-3xl sm:text-4xl md:text-[2.5rem]">
+          Wali Kelas PPLG 1
+        </h2>
+        <div class="section-divider w-32 mx-auto mt-5"></div>
+        <p class="text-mocha mt-5 max-w-lg mx-auto">
+          Tiga tahun, tiga pendamping yang menuntun perjalanan kami.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        {teachers.map((teacher) => <TeacherCard teacher={teacher} />)}
+      </div>
+    </section>
+
+    {/* ===== 4. FOOTER + MAP ===== */}
+    <footer class="footer relative bg-ivory/50 border-t border-rose/15 mt-10">
+      <div class="footer-content max-w-6xl mx-auto px-4 sm:px-8 py-12 sm:py-20">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="font-display font-semibold text-espresso text-2xl sm:text-3xl leading-tight">
+              SMK Negeri 1 Jatiroto
+            </h2>
+            <p class="text-mocha mt-3 leading-relaxed max-w-md">
+              Jl. Jenderal Sudirman, Jatiroto, Kabupaten Wonogiri,<br />
+              Jawa Tengah, Indonesia
+            </p>
+            <p class="text-taupe text-sm mt-4">
+              Yearbook Digital · Kelas PPLG 1 · Angkatan {gradYear}
+            </p>
+          </div>
+          <div class="map-embed-wrap">
+            <MapEmbed />
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-rose/10 py-6 text-center">
+        <p class="text-taupe text-xs sm:text-sm">
+          Dibuat dengan rindu untuk kenangan bersama &middot; {gradYear}
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  {/* ===== MODAL (shared shell) ===== */}
+  <StudentModal />
+</BaseLayout>
