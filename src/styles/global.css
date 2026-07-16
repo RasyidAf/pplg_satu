@@ -225,6 +225,31 @@ body {
   @media (min-width: 1024px) {
     .students-grid .polaroid-card:nth-child(2n) { margin-top: 3.5rem; }
   }
+
+  /* Mobile performance optimization: disable expensive blur and SVG procedural noise on small screens */
+  @media (max-width: 639px) {
+    .grain-overlay::after {
+      display: none !important;
+    }
+    .polaroid-inner::before {
+      display: none !important;
+    }
+    .scrapbook-tape {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      background-color: rgb(253, 248, 242) !important;
+    }
+    .section-divider {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      background-color: rgb(228, 178, 170) !important;
+    }
+    .glass-card {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      background: rgb(253, 248, 242) !important;
+    }
+  }
 }
 
 /* ------------------------------------------------------------------ */

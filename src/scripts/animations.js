@@ -265,7 +265,26 @@ function applyPolaroidRotation() {
 function initStudentStoryScroll() {
   applyPolaroidRotation(); // base tilt FIRST so it composes with the scrub timelines
   const isMobile = window.matchMedia("(max-width: 639px)").matches;
-  const dist = isMobile ? 60 : 100; // smaller sweep on mobile (cards are ~130px wide)
+  if (isMobile) {
+    // Mobile performance optimization: avoid 34 heavy continuous scrub timelines.
+    // Instead, trigger lightweight entrance tweens as cards scroll into the viewport.
+    gsap.utils.toArray(".polaroid-card").forEach((card) => {
+      gsap.from(card, {
+        scrollTrigger: {
+          trigger: card,
+          start: "top 90%",
+          toggleActions: "play none none none",
+        },
+        opacity: 0,
+        y: 28,
+        scale: 0.96,
+        duration: 0.45,
+        ease: "power2.out",
+      });
+    });
+    return;
+  }
+  const dist = 100;
   gsap.utils.toArray(".polaroid-card").forEach((card, i) => {
     const dir = i % 2 === 0 ? -1 : 1; // even DOM index: from LEFT; odd: from RIGHT
     const tl = gsap.timeline({
