@@ -1,23 +1,23 @@
 [
   {
     "grade": 10,
-    "name": "Dra. Endang Suprihatin",
-    "photo": "/photos/teachers/grade10.jpg",
-    "subject": "Informatika Dasar",
-    "quote": "Logika adalah dasar dari segala algoritma. Kuasai logikanya, maka bahasa pemrograman apa pun akan mudah dipahami."
+    "name": "Dwi Indah Astika Yuniarti, S.Pd",
+    "photo": null,
+    "subject": "DPK",
+    "quote": "Bahagia bukan karena hidup mudah, tapi karena hati kita memilih untuk tidak rumit."
   },
   {
     "grade": 11,
-    "name": "Muhammad Ridwan, S.Kom.",
-    "photo": "/photos/teachers/grade11.jpg",
-    "subject": "Pemrograman Web",
-    "quote": "Koding itu seperti seni. Semakin sering kalian berlatih, semakin indah karya yang kalian hasilkan di layar."
+    "name": "Hartini, S.Pd",
+    "photo": "/photos/grade11.jpeg",
+    "subject": "Bahasa Indonesia",
+    "quote": "Man Jadda Wajada."
   },
   {
     "grade": 12,
-    "name": "Sri Wahyuni, M.Pd.",
-    "photo": "/photos/teachers/grade12.jpg",
-    "subject": "Basis Data & Pemodelan",
-    "quote": "Jangan pernah takut salah ketik (error). Dari error itulah kalian belajar bagaimana menjadi pemecah masalah sejati."
+      "name": "Burhan Risa Pratiska, S.Pd",
+    "photo": "/photos/grade12.jpeg",
+    "subject": "Informatika",
+    "quote": "Sebaik - baiknya manusia adalah mereka yang bermanfaat bagi orang lain."
   }
 ]

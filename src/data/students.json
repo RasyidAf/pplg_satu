@@ -14,9 +14,9 @@
     "absen": 2,
     "name": "Amelia Khazanah",
     "nickname": "Amel",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/02.jpeg",
+    "quote": "Small steps every day create big chapters.",
+    "instagram": "frkajana",
     "role": null
   },
   {
@@ -34,9 +34,9 @@
     "absen": 4,
     "name": "Andiny Vhelita Zahra",
     "nickname": "Andiny",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/04.jpeg",
+    "quote": "I don't need validation to know my worth.",
+    "instagram": "vh.zar",
     "role": null
   },
   {
@@ -64,9 +64,9 @@
     "absen": 7,
     "name": "Chealsea Apri Sabbillillah",
     "nickname": "Chealsea",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/07.jpg",
+    "quote": "Tetap rendah hati meski nanti berada ditempat yang tinggi.",
+    "instagram": "seaaprll",
     "role": null
   },
   {
@@ -74,7 +74,7 @@
     "absen": 8,
     "name": "Destri Ana Bidani",
     "nickname": "Destri",
-    "photo": null,
+    "photo": "/photos/08.jpeg",
     "quote": null,
     "instagram": null,
     "role": null
@@ -124,7 +124,7 @@
     "absen": 13,
     "name": "Fitri Dwi Wulandari",
     "nickname": "Fitri",
-    "photo": null,
+    "photo": "/photos/13.jpeg",
     "quote": null,
     "instagram": null,
     "role": null
@@ -134,7 +134,7 @@
     "absen": 14,
     "name": "Hanifah Rahma Amalia",
     "nickname": "Hanifah",
-    "photo": null,
+    "photo": "/photos/14.jpeg",
     "quote": null,
     "instagram": null,
     "role": null
@@ -174,7 +174,7 @@
     "absen": 18,
     "name": "Kesya Dwi Andhini",
     "nickname": "Kesya",
-    "photo": null,
+    "photo": "/photos/18.jpeg",
     "quote": null,
     "instagram": null,
     "role": "sekretaris_1"
@@ -184,9 +184,9 @@
     "absen": 19,
     "name": "Muammar Hafidz Ihsan",
     "nickname": "Muammar",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/19.jpg",
+    "quote": "Jangan lupa sholat.",
+    "instagram": "iki_muk",
     "role": "seksi_perlengkapan_2"
   },
   {
@@ -194,9 +194,9 @@
     "absen": 20,
     "name": "Nadya Fitrian Maharani",
     "nickname": "Nadya",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/20.jpeg",
+    "quote": "Bukan tentang siapa yang paling cerdas, tapi siapa yang paling gigih berusaha.",
+    "instagram": "nnaadyaa__  ",
     "role": null
   },
   {
@@ -214,8 +214,8 @@
     "absen": 22,
     "name": "Najwa Istiqomah",
     "nickname": "Najwa",
-    "photo": null,
-    "quote": null,
+    "photo": "/photos/22.jpeg",
+    "quote": "Antara berhasil atau tidak biarkan takdir dan do'a berkelahi di atas langit.",
     "instagram": null,
     "role": null
   },
@@ -224,9 +224,9 @@
     "absen": 23,
     "name": "Nasya Anggellistya Anggraini",
     "nickname": "Nasya",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/23.webp",
+    "quote": "yang sudah tertakar, tidak mungkin tertukar.",
+    "instagram": "nsyangl. _",
     "role": "sekretaris_2"
   },
   {
@@ -254,7 +254,7 @@
     "absen": 26,
     "name": "Rasyid Amrul Fathony",
     "nickname": "Rasyid",
-    "photo": null,
+    "photo": "/photos/26.jpeg",
     "quote": "The more calmer you are, the more clearer you think",
     "instagram": null,
     "role": "keamanan_2"
@@ -284,9 +284,9 @@
     "absen": 29,
     "name": "Silva Arum Permata",
     "nickname": "Silva",
-    "photo": null,
-    "quote": null,
-    "instagram": null,
+    "photo": "/photos/29.jpg",
+    "quote":  "life is a game, be a player or played.",
+    "instagram": "arumslva",
     "role": null
   },
   {

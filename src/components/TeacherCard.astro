@@ -2,7 +2,7 @@
 interface Teacher {
   grade: number;
   name: string;
-  photo: string;
+  photo: string | null;
   subject: string;
   quote?: string;
 }
@@ -29,8 +29,18 @@ const initials = teacher.name
       <!-- Scrapbook Washi Tape -->
       <div class="scrapbook-tape left-1/2 -top-2.5 sm:-top-3 -translate-x-1/2 rotate-1 z-20"></div>
 
-      <div class="photo-placeholder w-24 h-24 sm:w-28 sm:h-28 rounded-full flex items-center justify-center mb-4 ring-2 ring-rose/20 bg-gradient-to-br from-sand to-ivory">
-        <span class="font-display text-2xl sm:text-3xl text-espresso/40 select-none">{initials}</span>
+      <div class="photo-placeholder w-24 h-24 sm:w-28 sm:h-28 rounded-full flex items-center justify-center mb-4 ring-2 ring-rose/20 bg-gradient-to-br from-sand to-ivory overflow-hidden relative">
+        {teacher.photo ? (
+          <img
+            src={teacher.photo}
+            alt={`Foto ${teacher.name}`}
+            class="w-full h-full object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+        ) : (
+          <span class="font-display text-2xl sm:text-3xl text-espresso/40 select-none">{initials}</span>
+        )}
       </div>
 
       <span class="text-[10px] sm:text-xs font-semibold tracking-wide uppercase text-rose bg-rose/10 px-3 py-1 rounded-full mb-2 sm:mb-3">
